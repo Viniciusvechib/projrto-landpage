@@ -1,0 +1,475 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    --amarelo: #E6C744;
+    --cinza: #C2C8DA;
+}
+
+/* classes utilitarias */
+.flex {
+    display: flex;
+}
+
+.flex-1 {
+    flex: 1;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.bg-primary {
+    background-color: var(--amarelo);
+}
+
+.bg-secondary {
+    background-color: var(--cinza);
+}
+
+.text-primary {
+    color: var(--amarelo);
+}
+
+
+
+
+header {
+    padding: 35px 100px;
+
+    & box-icon{
+        display: none;
+    }
+
+    & nav {
+        gap: 50px;
+
+        & a {
+            font-weight: 500;
+            font-size: 16px;
+            letter-spacing: 1%;
+            text-transform: uppercase;
+            color: black;
+            transition-duration: 200ms;
+
+            &:hover {
+                color: var(--amarelo);
+            }
+
+            &.btn {
+                background-color: black;
+                color: white;
+                padding: 0 22px;
+                line-height: 50px;
+                border-radius: 8px;
+
+                &:hover {
+                    background-color: var(--amarelo);
+                    color: black;
+                }
+            }
+        }
+    }
+}
+
+#banners {
+    padding: 0 100px;
+
+    & img {
+        width: 100%;
+    }
+}
+
+#marcas {
+    margin-top: 30px;
+    padding: 30px 100px;
+
+    & img {
+        mix-blend-mode: multiply;
+    }
+}
+
+
+#lancamentos {
+    padding: 0 100px;
+
+    h1 {
+        margin: 60px 0;
+        letter-spacing: 6%;
+        font-weight: 900;
+        position: relative;
+        display: inline-block;
+
+        & img {
+            width: 120px;
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+        }
+    }
+
+    & div {
+        display: flex;
+        gap: 60px;
+
+        & img {
+            height: 31%;
+            width: 31%;
+        }
+    }
+
+}
+
+#promocao {
+    height: 800px;
+    display: flex;
+    margin-top: 200px;
+
+    & img {
+        width: 52%;
+        height: 800px;
+    }
+
+    & .texto {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 50%;
+        & h1 {
+            font-size: 90px;
+            font-weight: 900;
+            position: relative;
+            z-index: 1;
+
+            & strong {
+                position: relative;
+                &::after{
+                    content: "";
+                    width: 110%;
+                    height: 100%;
+                    background-color: white;
+                    position: absolute;
+                    top: 0;
+                    left: -5%;
+                    z-index: -1;
+                    transform: rotate(-2deg);
+                }
+            }
+        }
+
+        & h2,
+        button {
+            margin-bottom: 20px;
+        }
+
+        & button {
+            background-color: black;
+            color: white;
+            height: 50px;
+            width: 130px;
+            font-weight: 400;
+            border-radius: 5px;
+            transition-duration: 200ms;
+
+            &:hover {
+                background-color: white;
+                color: #E6C744;
+            }
+        }
+    }
+
+}
+
+#favoritos {
+    padding: 100px;
+
+    & h1 {
+        margin: 60px 0;
+        letter-spacing: 6%;
+        font-weight: 900;
+        position: relative;
+        display: inline-block;
+
+        & img {
+            width: 120px;
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+        }
+    }
+
+    & .fotos {
+        display: flex;
+        gap: 30px;
+
+        & img {
+            width: 46%;
+            height: 80%;
+        }
+    }
+}
+
+#aplicativo {
+    display: flex;
+    margin-top: 200px;
+
+    & h1 {
+        margin-top: 150px;
+        margin-left: 200px;
+        font-weight: 900;
+    }
+
+    & h2,
+    .app {
+        margin-left: 200px;
+    }
+
+    & h2 {
+        font-size: 16px;
+        color: #7C7C7C;
+        font-weight: 500;
+        margin-bottom: 41px;
+    }
+
+    & .app {
+        display: flex;
+        gap: 20px;
+
+        & img {
+            height: 30%;
+            width: 30%;
+        }
+    }
+
+    & .celular {
+        height: 600px;
+    }
+
+    & .img{
+        width: 50%;
+        display: flex;
+        justify-content: center;
+    }
+}
+
+#novidades {
+    margin-top: 100px;
+    padding-top: 100px;
+    text-align: center;
+    color: white;
+    padding-bottom: 100px;
+
+    & h1 {
+        font-weight: 900;
+    }
+
+    & h2 {
+        font-weight: 300;
+        font-size: 20px;
+    }
+
+    & .sabor {
+        background-color: white;
+        margin: 0 auto;
+        width: 320px;
+        padding: 8px;
+        border-radius: 10px;
+        margin-top: 30px;
+        display: flex;
+        & input{
+            height: 46px;
+            padding-left: 10px;
+            flex: 1;
+            &:focus{
+                outline: none;
+            }
+        }
+        & button{
+            height: 46px;
+            background-color: black;
+            margin-left: 10px;
+            color: white;
+            padding: 0 20px;
+            border-radius: 5px;
+        }
+    }
+}
+
+footer {
+    background-color: black;
+    display: flex;
+    color: white;
+    padding-top: 100px;
+
+    & h1{
+        margin-left: 100px;
+    }
+
+    & h2 {
+        margin-left: 100px;
+        margin-bottom: 20px
+    }
+
+    & .um {
+
+        & h1 {
+            font-weight: 900;
+        }
+
+        & h2 {
+            color: #8E8E8E;
+            font-size: 15px;
+            font-weight: 400;
+        }
+
+        & .icones {
+            margin-left: 92px;
+
+            & box-icon {
+                padding: 5px;
+                margin-left: 8px;
+                height: 30px;
+                width: 30px;
+                background-color: #EBD96B;
+                border-radius: 5px;
+            }
+        }
+    }
+
+    & .dois {
+        display: flex;
+        margin-left: 300px;
+
+        & h1 {
+            font-size: 15px;
+            font-weight: 400;
+        }
+
+        & h2 {
+            color: #7A7A7A;
+            font-size: 15px;
+            font-weight: 400;
+        }
+    }
+}
+
+@media screen and (width <= 600px) {
+    header{
+        padding: 16px;
+        & box-icon{
+            margin-right: 16px;
+            display: block;
+        }
+        & nav{
+            display: none !important;
+        }
+    }
+    #banners{
+        padding: 16px;
+    }
+
+    #marcas{
+        padding: 16px;
+        overflow-x: auto;
+    }
+    #lancamentos{
+        padding: 16px;
+        & div{
+            flex-direction: column;
+            & img{
+                width: 100%;
+            }
+        }
+    }
+    #promocao{
+        flex-direction: column-reverse;
+        height: auto;
+        & img{
+            width: 100%;
+            height: auto;
+        }
+        & .texto{
+            width: 100%;
+            padding: 16px;
+            & h1{
+                font-size: 36px;
+            }
+            & h2{
+                font-size: 20px;
+            }
+        }
+    }
+    #favoritos{
+        padding: 16px;
+        & .fotos{
+            flex-direction: column;
+            & img{
+                width: 100%;
+            }
+        }
+    }
+    #aplicativo{
+        flex-direction: column;
+        padding: 16px;
+        text-align: center;
+        & h1{
+            margin: 0;
+        }
+        & h2, .app{
+            margin: 0;
+        }
+        & .app{
+            justify-content: center;
+            margin-top: 10px;
+        }
+        & .img{
+            width: 100%;
+            & img{
+                width: 100%;
+                height: auto;
+            }
+        }
+    }
+    footer{
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+
+        & h1, h2{
+            margin: 0;
+        }
+
+        & .um{
+            & h1, h2, .icones{
+                margin: 0;
+                margin-bottom: 10px;
+            }
+        }
+
+        & .dois{
+            flex-direction: column;
+            /* text-align: center; */
+            margin: 0;
+            & h1{
+                margin-bottom: 10px;
+            }
+        }
+    }
+
+
+
+}
